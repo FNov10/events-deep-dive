@@ -9,7 +9,7 @@ on:
     types:
       [opened]
     paths:
-      ['**.js']
+      ['**.html']
     branches:
       - 'main'
   workflow_dispatch: # Need to add colon even if there is no sub-configuration
