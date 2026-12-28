@@ -11,9 +11,11 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env: 
+      EVENT: ${{ toJSON(github.event) }}
     steps:
       - name: Output event data
-        run: echo "${{ toJSON(github.event) }}"
+        run: echo "$EVENT"
       - name: Get code
         uses: actions/checkout@v3
       - name: Install dependencies
