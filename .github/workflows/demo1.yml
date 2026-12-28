@@ -2,10 +2,12 @@ name: Events Demo 1
 on: 
   push:
     branches:
-      [main, dev]
+      ['main', dev]
   pull_request:
     types:
       [opened]
+    paths:
+      ['**.js']
   workflow_dispatch: # Need to add colon even if there is no sub-configuration
       
 jobs:
