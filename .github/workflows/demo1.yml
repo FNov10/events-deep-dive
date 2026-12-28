@@ -10,6 +10,8 @@ on:
       [opened]
     paths:
       ['**.js']
+    branches:
+      - 'main'
   workflow_dispatch: # Need to add colon even if there is no sub-configuration
       
 jobs:
